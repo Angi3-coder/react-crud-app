@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Janet Doe",
+      "email": "janet@gmail.com",
+      "role": "Admin"
+    },
+    {
+      "id": "2",
+      "name": "John Doe",
+      "email": "john@gmail.com",
+      "role": "User"
+    },
+    {
+      "id": "3",
+      "name": "James Adams",
+      "email": "james@gmail.com",
+      "role": "User"
+    },
+    {
+      "name": "Alice",
+      "email": "alice@gmail.com",
+      "role": "admin",
+      "id": "6C7BuotJB-I"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
